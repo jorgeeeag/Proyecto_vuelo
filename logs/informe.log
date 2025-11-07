@@ -1,0 +1,12 @@
+=== INFORME DE SIMULACIÓN ===
+
+Tiempo simulado (min): 10
+Vuelos atendidos: 5
+Emergencias gestionadas: 1
+
+=== DETALLE DE VUELOS ===
+- IB101 (ATERRIZAJE): COMPLETADO [t_inicio=3, t_fin=6]
+- IB202 (ATERRIZAJE): COMPLETADO
+- UX303 (DESPEGUE): COMPLETADO [t_inicio=3, t_fin=6]
+- VY404 (DESPEGUE): COMPLETADO [t_inicio=6, t_fin=9]
+- AF505 (ATERRIZAJE): COMPLETADO
